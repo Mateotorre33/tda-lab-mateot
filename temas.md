@@ -35,4 +35,5 @@ y conseguido en toda su carrera profesional futbolística.
 Fue una matemática y escritora británica, reconocida universalmente como la primera programadora de la historia,
 nació en Londres el 10 de diciembre de 1815. Fue hija del célebre poeta romántico Lord Byron y de Annabella Milbanke.
  Se casó con William King (posteriormente conde de Lovelace) y tuvo tres hijos. Falleció el 27 de noviembre de 1852 a los 36 años.
- 
+
+ .[https://es.wikipedia.org/wiki/Ada_Lovelace).
