@@ -38,5 +38,5 @@ nació en Londres el 10 de diciembre de 1815. Fue hija del célebre poeta román
 
  .[https://es.wikipedia.org/wiki/Ada_Lovelace).
 
-!.[Ada Lovelace].(https://github.com/Mateotorre33/tda-lab-mateot/commit/72694e1211cce707d935b53e4fa399913abc21d2#diff-c3d6d64b3d9cdcf23ab37f44c3a586f2c23866892a9df2e16a52b4b0df141fe6).{: width="300"}
+!.[Ada Lovelace].().{: width="300"}
 Pie de foto: Imagen: Autor de la foto: Alfred Edward Chalon
