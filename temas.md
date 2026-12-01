@@ -28,3 +28,11 @@ y conseguido en toda su carrera profesional futbolística.
 ![Mi imagen](capturas/lionel-messi.jpg)
 
 [premio princesa Messi](https://www.fpa.es/es/premios-princesa-de-asturias/premiados/2026-leo-messi/?)
+
+---
+1/12/2026 Ada Lovelace.
+
+Fue una matemática y escritora británica, reconocida universalmente como la primera programadora de la historia,
+nació en Londres el 10 de diciembre de 1815. Fue hija del célebre poeta romántico Lord Byron y de Annabella Milbanke.
+ Se casó con William King (posteriormente conde de Lovelace) y tuvo tres hijos. Falleció el 27 de noviembre de 1852 a los 36 años.
+ 
